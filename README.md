@@ -36,3 +36,7 @@ The action follows the official `typos` release artifact names and supports:
 | **Windows** | `x64`, `arm64` |
 
 Windows `arm64` requires typos v1.51.1 or later.
+
+## License
+
+This action is licensed under the [Apache License 2.0](LICENSE).
